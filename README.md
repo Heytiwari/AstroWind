@@ -63,11 +63,11 @@ Add project screenshots here to showcase the design and responsive layout. Save 
 
 ### Desktop Preview
 
-![AstroWind Desktop Preview](assets/images/project-preview.png)
+![AstroWind Desktop Preview](./screenshorts/desktop.png)
 
 ### Responsive Preview
 
-![AstroWind Responsive Preview](assets/images/responsive-preview.png)
+![AstroWind Responsive Preview](./screenshorts/mobile.png)
 
 ## 🎬 Demo Video
 
@@ -77,7 +77,7 @@ You can add a demo video to your repository and link it here. For example, place
 
 > **GitHub README note:** GitHub Markdown does not support embedding a video player in a README in the same way as HTML pages. You can link to a video file, or upload the video to a supported hosting platform and link to it. You can also use a thumbnail image that links to the hosted video:
 
-[![Watch the AstroWind Demo](assets/images/video-thumbnail.png)](https://your-video-link-here)
+[![▶️ Watch the AstroWind Demo](./screenshorts/AstroWind%20Futuristic%20Landing%20Page%20Banner.png)](https://your-video-link-here)
 
 ## 🚀 Getting Started
 
