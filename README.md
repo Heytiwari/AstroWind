@@ -35,16 +35,17 @@ AstroWind is a frontend practice project featuring a polished landing page layou
 ```text
 AstroWind/
 ├── assets/
-│   └── images/
-│       ├── 1.jpg
-│       ├── 2.jpg
-│       ├── 3.jpg
-│       ├── 4.jpg
-│       ├── apple-touch-icon.png
-│       ├── hero-image
-│       ├── laptop-img
-│       ├── sideimg-1.jpg
-│       └── sideimg-2.jpg
+│   ├── images/
+│   │   ├── 1.jpg
+│   │   ├── 2.jpg
+│   │   ├── 3.jpg
+│   │   ├── 4.jpg
+│   │   ├── apple-touch-icon.png
+│   │   ├── hero-image
+│   │   ├── laptop-img
+│   │   ├── sideimg-1.jpg
+│   │   └── sideimg-2.jpg
+│   └── videos/              # Demo video files (optional)
 ├── css/
 │   ├── input.css           # Tailwind CSS source file
 │   └── output.css          # Compiled Tailwind stylesheet
@@ -56,13 +57,34 @@ AstroWind/
 └── README.md                # Project documentation
 ```
 
+## 🖼️ Screenshots & Preview
+
+Add project screenshots here to showcase the design and responsive layout. Save screenshots inside the `assets/images/` folder and update the filenames below to match your images.
+
+### Desktop Preview
+
+![AstroWind Desktop Preview](assets/images/project-preview.png)
+
+### Responsive Preview
+
+![AstroWind Responsive Preview](assets/images/responsive-preview.png)
+
+## 🎬 Demo Video
+
+You can add a demo video to your repository and link it here. For example, place the video file in a `assets/videos/` folder:
+
+[▶️ Watch AstroWind Project Demo](assets/videos/astrowind-demo.mp4)
+
+> **GitHub README note:** GitHub Markdown does not support embedding a video player in a README in the same way as HTML pages. You can link to a video file, or upload the video to a supported hosting platform and link to it. You can also use a thumbnail image that links to the hosted video:
+
+[![Watch the AstroWind Demo](assets/images/video-thumbnail.png)](https://your-video-link-here)
+
 ## 🚀 Getting Started
 
 ### 1. Clone or download the project
 
 ```bash
-git clone <your-repository-url>
-cd AstroWind
+git clone https://github.com/Heytiwari/AstroWind.git
 ```
 
 ### 2. Open the project
