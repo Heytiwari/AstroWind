@@ -77,7 +77,13 @@ You can add a demo video to your repository and link it here. For example, place
 
 > **GitHub README note:** GitHub Markdown does not support embedding a video player in a README in the same way as HTML pages. You can link to a video file, or upload the video to a supported hosting platform and link to it. You can also use a thumbnail image that links to the hosted video:
 
-[![▶️ Watch the AstroWind Demo](./screenshorts/AstroWind%20Futuristic%20Landing%20Page%20Banner.png)](<video controls src="20261219-0820-47.8184658.mp4" title="Title"></video>)
+<video
+    controls
+    poster="./screenshorts/AstroWind%20Futuristic%20Landing%20Page%20Banner.png"
+    src="20261219-0820-47.8184658.mp4"
+    title="AstroWind Demo"
+    width="100%">
+</video>
 
 ## 🚀 Getting Started
 
