@@ -73,7 +73,7 @@ Add project screenshots here to showcase the design and responsive layout. Save 
 
 You can add a demo video to your repository and link it here. For example, place the video file in a `assets/videos/` folder:
 
-[▶️ Watch AstroWind Project Demo](https://drive.google.com/file/d/13vNvF81XnKjCydoz5YLZ4E4dj5n0JQGW/view?usp=sharing)
+[▶️ Watch AstroWind Project Demo]()
 
 > **GitHub README note:** GitHub Markdown does not support embedding a video player in a README in the same way as HTML pages. You can link to a video file, or upload the video to a supported hosting platform and link to it. You can also use a thumbnail image that links to the hosted video:
 
