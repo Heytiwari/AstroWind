@@ -61,13 +61,20 @@ AstroWind/
 
 Add project screenshots here to showcase the design and responsive layout. Save screenshots inside the `assets/images/` folder and update the filenames below to match your images.
 
-### Desktop Preview
 
-![AstroWind Desktop Preview](./screenshorts/desktop.png)
+### 📱 Responsive Previews (Optional)
+| Desktop View |
+| :---: |
+| ![Desktop Preview](./screenshorts/desktop.png) |
 
-### Responsive Preview
+---
 
-![AstroWind Responsive Preview](./screenshorts/mobile.png)
+### 📱 Responsive Previews (Optional)
+| Tablet | Mobile |
+| :---: | :---: |
+| ![Tablet Preview](./screenshorts/tablet.png) | ![Mobile Preview](./screenshorts/mobile.png) |
+
+---
 
 ## 🎬 Demo Video
 
